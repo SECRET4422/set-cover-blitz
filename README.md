@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/SECRET4422/set-cover-blitz/rank.svg)](https://make.fun/bounty/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499)
 [![reward](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/SECRET4422/set-cover-blitz/reward.svg)](https://make.fun/bounty/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499)
 
-Exact minimum set cover solver for batches of small instances: iterative-deepening bitmask depth-first search from a packing lower bound, with a greedy upper bound, residual candidate dominance and a rarity-weighted candidate order, in pure Python 3.13 (standard library only).
+Exact minimum set cover solver for batches of small instances: rarity-ordered bitmask preprocessing, packing lower bound, greedy + width-48 beam upper bound, and packed-gain iterative-deepening depth-first search with top-k pruning and inline depth-2 checks in pure Python 3.13 (standard library only).
 
 ## Run it
 
